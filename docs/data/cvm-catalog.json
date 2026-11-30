@@ -6,7 +6,7 @@
     {
       "id": "fii-doc-inf_mensal",
       "title": "FII: Documentos: Informe Mensal Estruturado",
-      "metadataUpdated": "2026-11-23T11:01:35.491095",
+      "metadataUpdated": "2026-11-30T11:01:31.012435",
       "license": "odc-odbl",
       "datasetUrl": "https://dados.cvm.gov.br/dataset/fii-doc-inf_mensal",
       "resources": [
@@ -20,31 +20,31 @@
           "name": "Informes Mensais Estruturados de Fundos de Investimento Imobiliário (2022)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2022.zip",
-          "lastModified": "2026-11-23T08:01:34.578527"
+          "lastModified": "2026-11-30T08:01:30.116931"
         },
         {
           "name": "Informes Mensais Estruturados de Fundos de Investimento Imobiliário (2023)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2023.zip",
-          "lastModified": "2026-11-23T08:01:34.781708"
+          "lastModified": "2026-11-30T08:01:30.351317"
         },
         {
           "name": "Informes Mensais Estruturados de Fundos de Investimento Imobiliário (2024)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2024.zip",
-          "lastModified": "2026-11-23T08:01:34.984786"
+          "lastModified": "2026-11-30T08:01:30.534934"
         },
         {
           "name": "Informes Mensais Estruturados de Fundos de Investimento Imobiliário (2025)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2025.zip",
-          "lastModified": "2026-11-23T08:01:35.187910"
+          "lastModified": "2026-11-30T08:01:30.722474"
         },
         {
           "name": "Informes Mensais Estruturados de Fundos de Investimento Imobiliário (2026)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-          "lastModified": "2026-11-23T08:01:35.406657"
+          "lastModified": "2026-11-30T08:01:30.928153"
         },
         {
           "name": "Dicionário de Dados",
@@ -57,7 +57,7 @@
     {
       "id": "cia_aberta-cad",
       "title": "Cias Abertas: Informação Cadastral",
-      "metadataUpdated": "2026-11-27T11:00:37.055279",
+      "metadataUpdated": "2026-11-30T11:01:06.089561",
       "license": "odc-odbl",
       "datasetUrl": "https://dados.cvm.gov.br/dataset/cia_aberta-cad",
       "resources": [
@@ -65,7 +65,7 @@
           "name": "Cias Abertas",
           "format": "CSV",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
-          "lastModified": "2026-11-27T08:00:36.978183"
+          "lastModified": "2026-11-30T08:01:06.009158"
         },
         {
           "name": "Dicionário de Dados",
@@ -78,7 +78,7 @@
     {
       "id": "cia_aberta-doc-dfp",
       "title": "Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP)",
-      "metadataUpdated": "2026-11-23T11:01:14.826341",
+      "metadataUpdated": "2026-11-30T11:01:08.887600",
       "license": "odc-odbl",
       "datasetUrl": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-dfp",
       "resources": [
@@ -92,31 +92,31 @@
           "name": "Formulários de Demonstrações Financeiras Padronizadas de Cias Abertas (2022)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2022.zip",
-          "lastModified": "2026-11-23T08:01:13.831375"
+          "lastModified": "2026-11-30T08:01:07.994307"
         },
         {
           "name": "Formulários de Demonstrações Financeiras Padronizadas de Cias Abertas (2023)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2023.zip",
-          "lastModified": "2026-11-23T08:01:14.081423"
+          "lastModified": "2026-11-30T08:01:08.181803"
         },
         {
           "name": "Formulários de Demonstrações Financeiras Padronizadas de Cias Abertas (2024)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2024.zip",
-          "lastModified": "2026-11-23T08:01:14.331413"
+          "lastModified": "2026-11-30T08:01:08.416219"
         },
         {
           "name": "Formulários de Demonstrações Financeiras Padronizadas de Cias Abertas (2025)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
-          "lastModified": "2026-11-23T08:01:14.527865"
+          "lastModified": "2026-11-30T08:01:08.596229"
         },
         {
           "name": "Formulários de Demonstrações Financeiras Padronizadas de Cias Abertas (2026)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2026.zip",
-          "lastModified": "2026-11-23T08:01:14.722658"
+          "lastModified": "2026-11-30T08:01:08.799333"
         },
         {
           "name": "Dicionário de Dados",
@@ -129,7 +129,7 @@
     {
       "id": "cia_aberta-doc-itr",
       "title": "Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR)",
-      "metadataUpdated": "2026-11-23T11:01:18.954639",
+      "metadataUpdated": "2026-11-30T11:01:13.250120",
       "license": "odc-odbl",
       "datasetUrl": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-itr",
       "resources": [
@@ -143,31 +143,31 @@
           "name": "Formulários de Informações Trimestrais de Cias Abertas (2022)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2022.zip",
-          "lastModified": "2026-11-23T08:01:18.050145"
+          "lastModified": "2026-11-30T08:01:12.077789"
         },
         {
           "name": "Formulários de Informações Trimestrais de Cias Abertas (2023)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2023.zip",
-          "lastModified": "2026-11-23T08:01:18.253252"
+          "lastModified": "2026-11-30T08:01:12.327781"
         },
         {
           "name": "Formulários de Informações Trimestrais de Cias Abertas (2024)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2024.zip",
-          "lastModified": "2026-11-23T08:01:18.461504"
+          "lastModified": "2026-11-30T08:01:12.595802"
         },
         {
           "name": "Formulários de Informações Trimestrais de Cias Abertas (2025)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2025.zip",
-          "lastModified": "2026-11-23T08:01:18.661410"
+          "lastModified": "2026-11-30T08:01:12.861427"
         },
         {
           "name": "Formulários de Informações Trimestrais de Cias Abertas (2026)",
           "format": "ZIP",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
-          "lastModified": "2026-11-23T08:01:18.864518"
+          "lastModified": "2026-11-30T08:01:13.111479"
         },
         {
           "name": "Dicionário de Dados",

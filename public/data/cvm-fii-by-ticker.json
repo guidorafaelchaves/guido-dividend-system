@@ -128,11 +128,11 @@
       "ticker": "APXM11",
       "cnpj": "43010485000107",
       "referenceDate": "2026-10-01",
-      "netAssets": 353734712.1,
+      "netAssets": 354781210.17,
       "units": 2829142,
       "holders": 776,
-      "navReported": 125.032505,
-      "navCalculated": 125.032505,
+      "navReported": 125.402405,
+      "navCalculated": 125.402405,
       "navValidated": true
     },
     {
@@ -458,11 +458,11 @@
       "ticker": "BRCR11",
       "cnpj": "08924783000101",
       "referenceDate": "2026-10-01",
-      "netAssets": 2193545904.0,
+      "netAssets": 2104464996.44,
       "units": 26638202,
       "holders": 106644,
-      "navReported": 82.345869,
-      "navCalculated": 82.345869,
+      "navReported": 79.001766,
+      "navCalculated": 79.001766,
       "navValidated": true
     },
     {
@@ -895,9 +895,9 @@
       "ticker": "DOVL11",
       "cnpj": "10522648000181",
       "referenceDate": "2026-10-01",
-      "netAssets": 38939630.51,
+      "netAssets": 38947542.45,
       "holders": 101,
-      "navReported": 586.387166
+      "navReported": 586.506311
     },
     {
       "ticker": "DPRO11",
@@ -1314,11 +1314,11 @@
       "ticker": "GGRC11",
       "cnpj": "26614291000100",
       "referenceDate": "2026-10-01",
-      "netAssets": 3777611904.3,
-      "units": 345709457,
-      "holders": 411230,
-      "navReported": 10.927129,
-      "navCalculated": 10.927129,
+      "netAssets": 3912346681.07,
+      "units": 345353918,
+      "holders": 440043,
+      "navReported": 11.328514,
+      "navCalculated": 11.328514,
       "navValidated": true
     },
     {
@@ -2146,8 +2146,11 @@
       "cnpj": "63429256000139",
       "referenceDate": "2026-10-01",
       "netAssets": 34229553.04,
+      "units": 3150000,
       "holders": 6,
-      "navReported": 0.054719
+      "navReported": 10.866525,
+      "navCalculated": 10.866525,
+      "navValidated": true
     },
     {
       "ticker": "LTMT11",
@@ -2227,11 +2230,11 @@
       "ticker": "MCHY11",
       "cnpj": "36655973000106",
       "referenceDate": "2026-10-01",
-      "netAssets": 1083374607.74,
+      "netAssets": 1086680131.89,
       "units": 111598921,
       "holders": 91659,
-      "navReported": 9.707752,
-      "navCalculated": 9.707752,
+      "navReported": 9.737371,
+      "navCalculated": 9.737371,
       "navValidated": true
     },
     {
@@ -2994,11 +2997,11 @@
       "ticker": "RZZI11",
       "cnpj": "54134474000155",
       "referenceDate": "2026-10-01",
-      "netAssets": 144866720.67,
+      "netAssets": 146084726.97,
       "units": 111541,
       "holders": 115,
-      "navReported": 1298.775524,
-      "navCalculated": 1298.775524,
+      "navReported": 1309.695331,
+      "navCalculated": 1309.695331,
       "navValidated": true
     },
     {

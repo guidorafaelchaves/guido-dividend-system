@@ -7,7 +7,7 @@
   "coverage": {
     "funds": 1446,
     "filesWithRecognizedSchema": 2,
-    "observationsValidated": 21674
+    "observationsValidated": 21681
   },
   "metrics": [
     {
@@ -367,11 +367,11 @@
     {
       "cnpj": "08924783000101",
       "referenceDate": "2026-10-01",
-      "netAssets": 2193545904.0,
+      "netAssets": 2104464996.44,
       "units": 26638202,
       "holders": 106644,
-      "navReported": 82.345869,
-      "navCalculated": 82.345869,
+      "navReported": 79.001766,
+      "navCalculated": 79.001766,
       "navValidated": true
     },
     {
@@ -488,9 +488,9 @@
     {
       "cnpj": "10522648000181",
       "referenceDate": "2026-10-01",
-      "netAssets": 38939630.51,
+      "netAssets": 38947542.45,
       "holders": 101,
-      "navReported": 586.387166
+      "navReported": 586.506311
     },
     {
       "cnpj": "10869155000112",
@@ -2266,11 +2266,11 @@
     {
       "cnpj": "26614291000100",
       "referenceDate": "2026-10-01",
-      "netAssets": 3777611904.3,
-      "units": 345709457,
-      "holders": 411230,
-      "navReported": 10.927129,
-      "navCalculated": 10.927129,
+      "netAssets": 3912346681.07,
+      "units": 345353918,
+      "holders": 440043,
+      "navReported": 11.328514,
+      "navCalculated": 11.328514,
       "navValidated": true
     },
     {
@@ -4054,11 +4054,11 @@
     {
       "cnpj": "36655973000106",
       "referenceDate": "2026-10-01",
-      "netAssets": 1083374607.74,
+      "netAssets": 1086680131.89,
       "units": 111598921,
       "holders": 91659,
-      "navReported": 9.707752,
-      "navCalculated": 9.707752,
+      "navReported": 9.737371,
+      "navCalculated": 9.737371,
       "navValidated": true
     },
     {
@@ -5330,11 +5330,11 @@
     {
       "cnpj": "43010485000107",
       "referenceDate": "2026-10-01",
-      "netAssets": 353734712.1,
+      "netAssets": 354781210.17,
       "units": 2829142,
       "holders": 776,
-      "navReported": 125.032505,
-      "navCalculated": 125.032505,
+      "navReported": 125.402405,
+      "navCalculated": 125.402405,
       "navValidated": true
     },
     {
@@ -7634,11 +7634,11 @@
     {
       "cnpj": "54134474000155",
       "referenceDate": "2026-10-01",
-      "netAssets": 144866720.67,
+      "netAssets": 146084726.97,
       "units": 111541,
       "holders": 115,
-      "navReported": 1298.775524,
-      "navCalculated": 1298.775524,
+      "navReported": 1309.695331,
+      "navCalculated": 1309.695331,
       "navValidated": true
     },
     {
@@ -7954,11 +7954,11 @@
     {
       "cnpj": "55314271000103",
       "referenceDate": "2026-10-01",
-      "netAssets": 37004058.46,
+      "netAssets": 37541805.04,
       "units": 58281,
       "holders": 1,
-      "navReported": 634.924906,
-      "navCalculated": 634.924906,
+      "navReported": 644.151697,
+      "navCalculated": 644.151697,
       "navValidated": true
     },
     {
@@ -9275,7 +9275,7 @@
     },
     {
       "cnpj": "60373688000187",
-      "referenceDate": "2026-09-01",
+      "referenceDate": "2026-10-01",
       "netAssets": 154781619.11,
       "units": 1350000,
       "holders": 2524,
@@ -9299,7 +9299,7 @@
     },
     {
       "cnpj": "60480984000187",
-      "referenceDate": "2026-09-01",
+      "referenceDate": "2026-10-01",
       "netAssets": 33037716.09,
       "units": 290000,
       "holders": 1359,
@@ -9619,7 +9619,7 @@
       "referenceDate": "2026-10-01",
       "netAssets": 43189463.64,
       "holders": 17,
-      "navReported": 0.844561
+      "navReported": 84.505893
     },
     {
       "cnpj": "61516271000199",
@@ -9676,8 +9676,11 @@
       "cnpj": "61667274000123",
       "referenceDate": "2026-10-01",
       "netAssets": 45697169.03,
+      "units": 41384,
       "holders": 107,
-      "navReported": 5.393043
+      "navReported": 1104.223106,
+      "navCalculated": 1104.223106,
+      "navValidated": true
     },
     {
       "cnpj": "61702958000119",
@@ -10225,7 +10228,7 @@
       "referenceDate": "2026-10-01",
       "netAssets": 81140276.37,
       "holders": 418,
-      "navReported": 0.539843
+      "navReported": 108.981698
     },
     {
       "cnpj": "62883138000133",
@@ -10299,11 +10302,11 @@
     {
       "cnpj": "62992889000198",
       "referenceDate": "2026-10-01",
-      "netAssets": 1174698867.84,
-      "units": 11742397,
+      "netAssets": 1174204695.11,
+      "units": 11657430,
       "holders": 2,
-      "navReported": 98.592317,
-      "navCalculated": 100.039103,
+      "navReported": 100.725863,
+      "navCalculated": 100.725863,
       "navValidated": true
     },
     {
@@ -10451,8 +10454,11 @@
       "cnpj": "63279000000192",
       "referenceDate": "2026-10-01",
       "netAssets": 54819784.59,
+      "units": 5000000,
       "holders": 25,
-      "navReported": 0.056095
+      "navReported": 10.963957,
+      "navCalculated": 10.963957,
+      "navValidated": true
     },
     {
       "cnpj": "63279539000141",
@@ -10547,8 +10553,11 @@
       "cnpj": "63429256000139",
       "referenceDate": "2026-10-01",
       "netAssets": 34229553.04,
+      "units": 3150000,
       "holders": 6,
-      "navReported": 0.054719
+      "navReported": 10.866525,
+      "navCalculated": 10.866525,
+      "navValidated": true
     },
     {
       "cnpj": "63441263000156",
@@ -10758,7 +10767,9 @@
       "netAssets": 49683393.99,
       "units": 556000,
       "holders": 6,
-      "navReported": 893.586223
+      "navReported": 89.358622,
+      "navCalculated": 89.358622,
+      "navValidated": true
     },
     {
       "cnpj": "63700460000142",
@@ -10866,7 +10877,7 @@
       "referenceDate": "2026-10-01",
       "netAssets": 528632331.26,
       "holders": 22,
-      "navReported": 0.498973
+      "navReported": 99912.781299
     },
     {
       "cnpj": "63811693000112",
@@ -12005,9 +12016,9 @@
     {
       "cnpj": "66987515000135",
       "referenceDate": "2026-10-01",
-      "netAssets": 53579349.04,
+      "netAssets": 53584945.35,
       "holders": 1,
-      "navReported": 98.664677
+      "navReported": 98.674982
     },
     {
       "cnpj": "66992565000100",
