@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAtUtc": "2026-12-04T19:31:07+00:00",
-  "githubRunId": "47409087224",
+  "checkedAtUtc": "2026-12-08T00:12:51+00:00",
+  "githubRunId": "47951626024",
   "source": "GitHub Actions - Radar CVM",
   "cvmMetricsStep": "success",
   "mappingStep": "success",
@@ -14,7 +14,7 @@
     "conflictingTickers": 0,
     "ambiguousCnpjs": 35,
     "fiisWithCvmMetrics": 357,
-    "cvmFundsUnmatched": 1089
+    "cvmFundsUnmatched": 1090
   },
   "notes": "Vínculos ticker/CNPJ confirmados pelo processo de cruzamento"
 }

@@ -5,9 +5,9 @@
   "year": 2026,
   "sourceUrl": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
   "coverage": {
-    "funds": 1446,
+    "funds": 1447,
     "filesWithRecognizedSchema": 2,
-    "observationsValidated": 21681
+    "observationsValidated": 21709
   },
   "metrics": [
     {
@@ -310,11 +310,11 @@
     {
       "cnpj": "08098114000128",
       "referenceDate": "2026-10-01",
-      "netAssets": 748869710.03,
+      "netAssets": 754818230.39,
       "units": 8898724,
       "holders": 816,
-      "navReported": 84.154729,
-      "navCalculated": 84.154729,
+      "navReported": 84.823198,
+      "navCalculated": 84.823198,
       "navValidated": true
     },
     {
@@ -376,10 +376,10 @@
     },
     {
       "cnpj": "08971868000140",
-      "referenceDate": "2026-10-01",
-      "netAssets": 3324653.78,
+      "referenceDate": "2026-11-01",
+      "netAssets": 3432964.17,
       "holders": 1,
-      "navReported": 121.2346
+      "navReported": 125.184174
     },
     {
       "cnpj": "09006914000134",
@@ -629,11 +629,11 @@
     {
       "cnpj": "11769604000113",
       "referenceDate": "2026-10-01",
-      "netAssets": 1655915406.99,
+      "netAssets": 1345375230.02,
       "units": 105215431,
       "holders": 6711,
-      "navReported": 15.738332,
-      "navCalculated": 15.738332,
+      "navReported": 12.786862,
+      "navCalculated": 12.786862,
       "navValidated": true
     },
     {
@@ -769,10 +769,10 @@
     },
     {
       "cnpj": "12989974000129",
-      "referenceDate": "2026-10-01",
-      "netAssets": 6923006700.56,
+      "referenceDate": "2026-11-01",
+      "netAssets": 6921510867.0,
       "holders": 1,
-      "navReported": 1.461888
+      "navReported": 1.461572
     },
     {
       "cnpj": "13000836000138",
@@ -843,11 +843,11 @@
     {
       "cnpj": "13551286000145",
       "referenceDate": "2026-10-01",
-      "netAssets": 215368832.38,
+      "netAssets": 218186499.35,
       "units": 34134825,
       "holders": 70870,
-      "navReported": 6.309358,
-      "navCalculated": 6.309358,
+      "navReported": 6.391903,
+      "navCalculated": 6.391903,
       "navValidated": true
     },
     {
@@ -1330,11 +1330,11 @@
     {
       "cnpj": "17282011000104",
       "referenceDate": "2026-10-01",
-      "netAssets": 677162859.5,
+      "netAssets": 680338266.9,
       "units": 719785,
       "holders": 1,
-      "navReported": 940.7849,
-      "navCalculated": 940.7849,
+      "navReported": 945.196506,
+      "navCalculated": 945.196506,
       "navValidated": true
     },
     {
@@ -1560,12 +1560,12 @@
     },
     {
       "cnpj": "18874965000179",
-      "referenceDate": "2026-10-01",
-      "netAssets": 170386759.94,
+      "referenceDate": "2026-11-01",
+      "netAssets": 169894953.97,
       "units": 166750,
       "holders": 111,
-      "navReported": 1021.809655,
-      "navCalculated": 1021.809655,
+      "navReported": 1018.860294,
+      "navCalculated": 1018.860294,
       "navValidated": true
     },
     {
@@ -1731,10 +1731,10 @@
     },
     {
       "cnpj": "20118507000151",
-      "referenceDate": "2026-10-01",
-      "netAssets": 101976936.25,
+      "referenceDate": "2026-11-01",
+      "netAssets": 101921015.56,
       "holders": 1,
-      "navReported": 3353.239497
+      "navReported": 3351.400694
     },
     {
       "cnpj": "20132453000189",
@@ -1843,12 +1843,12 @@
     },
     {
       "cnpj": "21500481000174",
-      "referenceDate": "2026-10-01",
-      "netAssets": 70739040.0,
+      "referenceDate": "2026-11-01",
+      "netAssets": 70944088.36,
       "units": 661867,
       "holders": 1,
-      "navReported": 106.878028,
-      "navCalculated": 106.878028,
+      "navReported": 107.187831,
+      "navCalculated": 107.187831,
       "navValidated": true
     },
     {
@@ -1986,10 +1986,10 @@
     },
     {
       "cnpj": "23120006000106",
-      "referenceDate": "2026-10-01",
-      "netAssets": 12483206.38,
+      "referenceDate": "2026-11-01",
+      "netAssets": 12438825.54,
       "holders": 28,
-      "navReported": 27.485187
+      "navReported": 27.38747
     },
     {
       "cnpj": "23120027000113",
@@ -2511,11 +2511,11 @@
     {
       "cnpj": "28548288000152",
       "referenceDate": "2026-09-01",
-      "netAssets": 6035402288.12,
+      "netAssets": 5993459781.25,
       "units": 62430701,
       "holders": 354483,
-      "navReported": 96.673627,
-      "navCalculated": 96.673627,
+      "navReported": 96.001802,
+      "navCalculated": 96.001802,
       "navValidated": true
     },
     {
@@ -4357,9 +4357,9 @@
     {
       "cnpj": "38456508000171",
       "referenceDate": "2026-10-01",
-      "netAssets": 51245748.91,
-      "holders": 727,
-      "navReported": 110.752059
+      "netAssets": 49844404.18,
+      "holders": 789,
+      "navReported": 107.72348
     },
     {
       "cnpj": "38456598000109",
@@ -4417,10 +4417,10 @@
     },
     {
       "cnpj": "39583723000104",
-      "referenceDate": "2026-10-01",
-      "netAssets": 122336501.47,
+      "referenceDate": "2026-11-01",
+      "netAssets": 122328811.11,
       "holders": 111,
-      "navReported": 3073.745684
+      "navReported": 3073.552461
     },
     {
       "cnpj": "39591218000101",
@@ -4635,11 +4635,11 @@
     {
       "cnpj": "40575940000123",
       "referenceDate": "2026-10-01",
-      "netAssets": 165039415.53,
+      "netAssets": 164525694.38,
       "units": 11733220,
-      "holders": 2505,
-      "navReported": 14.065995,
-      "navCalculated": 14.065995,
+      "holders": 2500,
+      "navReported": 14.022212,
+      "navCalculated": 14.022212,
       "navValidated": true
     },
     {
@@ -4766,9 +4766,9 @@
     {
       "cnpj": "41081336000103",
       "referenceDate": "2026-10-01",
-      "netAssets": 2064594350.95,
+      "netAssets": 2064599810.98,
       "holders": 1,
-      "navReported": 1094.514965
+      "navReported": 1094.51786
     },
     {
       "cnpj": "41081356000184",
@@ -4997,10 +4997,10 @@
     },
     {
       "cnpj": "41969521000139",
-      "referenceDate": "2026-10-01",
-      "netAssets": 49523783.16,
+      "referenceDate": "2026-11-01",
+      "netAssets": 49526272.13,
       "holders": 1,
-      "navReported": 966.71521
+      "navReported": 966.763795
     },
     {
       "cnpj": "41969537000141",
@@ -5427,10 +5427,10 @@
     },
     {
       "cnpj": "43619174000140",
-      "referenceDate": "2026-10-01",
-      "netAssets": 18829038.54,
+      "referenceDate": "2026-11-01",
+      "netAssets": 18803525.26,
       "holders": 1,
-      "navReported": 960.26389
+      "navReported": 958.962736
     },
     {
       "cnpj": "43619218000131",
@@ -5658,17 +5658,17 @@
     },
     {
       "cnpj": "44584965000144",
-      "referenceDate": "2026-10-01",
-      "netAssets": 10219101.44,
+      "referenceDate": "2026-11-01",
+      "netAssets": 10217304.45,
       "holders": 2,
-      "navReported": 1.522152
+      "navReported": 1.512303
     },
     {
       "cnpj": "44585121000118",
-      "referenceDate": "2026-10-01",
-      "netAssets": 10768755.89,
+      "referenceDate": "2026-11-01",
+      "netAssets": 10870714.8,
       "holders": 2,
-      "navReported": 468.719195
+      "navReported": 468.547146
     },
     {
       "cnpj": "44625562000104",
@@ -5740,10 +5740,10 @@
     },
     {
       "cnpj": "44683052000185",
-      "referenceDate": "2026-10-01",
-      "netAssets": 7878235.91,
+      "referenceDate": "2026-11-01",
+      "netAssets": 8277976.28,
       "holders": 1,
-      "navReported": 443.478162
+      "navReported": 465.98017
     },
     {
       "cnpj": "44705818000185",
@@ -5922,10 +5922,10 @@
     },
     {
       "cnpj": "45254732000146",
-      "referenceDate": "2026-10-01",
-      "netAssets": 103247775.07,
+      "referenceDate": "2026-11-01",
+      "netAssets": 114679818.96,
       "holders": 115,
-      "navReported": 122.972576
+      "navReported": 125.07342
     },
     {
       "cnpj": "45338646000111",
@@ -6122,10 +6122,10 @@
     },
     {
       "cnpj": "47669336000105",
-      "referenceDate": "2026-10-01",
-      "netAssets": 19096319.97,
+      "referenceDate": "2026-11-01",
+      "netAssets": 19096015.04,
       "holders": 1,
-      "navReported": 632.314987
+      "navReported": 632.30489
     },
     {
       "cnpj": "47669545000159",
@@ -6135,11 +6135,11 @@
     {
       "cnpj": "47896665000199",
       "referenceDate": "2026-10-01",
-      "netAssets": 1410399796.94,
+      "netAssets": 1410485632.82,
       "units": 123163844,
       "holders": 40377,
-      "navReported": 11.451411,
-      "navCalculated": 11.451411,
+      "navReported": 11.452108,
+      "navCalculated": 11.452108,
       "navValidated": true
     },
     {
@@ -6648,9 +6648,9 @@
     },
     {
       "cnpj": "51303221000170",
-      "referenceDate": "2026-10-01",
-      "netAssets": 7011227.84,
-      "units": 680369124003991,
+      "referenceDate": "2026-11-01",
+      "netAssets": 6984145.86,
+      "units": 681719124003991,
       "holders": 1,
       "navReported": 0.0
     },
@@ -6812,21 +6812,21 @@
     {
       "cnpj": "51786271000155",
       "referenceDate": "2026-10-01",
-      "netAssets": 217433199.84,
+      "netAssets": 219400226.69,
       "units": 173540,
       "holders": 131,
-      "navReported": 1252.928431,
-      "navCalculated": 1252.928431,
+      "navReported": 1264.263148,
+      "navCalculated": 1264.263148,
       "navValidated": true
     },
     {
       "cnpj": "51802350000102",
       "referenceDate": "2026-10-01",
-      "netAssets": 356266446.15,
+      "netAssets": 356216446.15,
       "units": 3492678,
       "holders": 8369,
-      "navReported": 102.003805,
-      "navCalculated": 102.003805,
+      "navReported": 101.989489,
+      "navCalculated": 101.989489,
       "navValidated": true
     },
     {
@@ -7712,10 +7712,10 @@
     },
     {
       "cnpj": "54419040000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 13424874.24,
+      "referenceDate": "2026-11-01",
+      "netAssets": 14407070.12,
       "holders": 3,
-      "navReported": 1498.992982
+      "navReported": 1499.975961
     },
     {
       "cnpj": "54422883000157",
@@ -7990,10 +7990,10 @@
     },
     {
       "cnpj": "55435378000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 24709655.29,
+      "referenceDate": "2026-11-01",
+      "netAssets": 24674168.62,
       "holders": 1,
-      "navReported": 862.630523
+      "navReported": 861.39166
     },
     {
       "cnpj": "55611150000123",
@@ -8055,11 +8055,11 @@
     {
       "cnpj": "55944877000122",
       "referenceDate": "2026-10-01",
-      "netAssets": 37541160.17,
+      "netAssets": 37750012.7,
       "units": 75650,
       "holders": 3,
-      "navReported": 496.247986,
-      "navCalculated": 496.247986,
+      "navReported": 499.00876,
+      "navCalculated": 499.00876,
       "navValidated": true
     },
     {
@@ -8160,9 +8160,9 @@
     {
       "cnpj": "56174611000100",
       "referenceDate": "2026-10-01",
-      "netAssets": 256255176.85,
-      "holders": 58,
-      "navReported": 2328.780775
+      "netAssets": 267595726.36,
+      "holders": 65,
+      "navReported": 2246.966041
     },
     {
       "cnpj": "56191016000183",
@@ -8302,12 +8302,12 @@
     },
     {
       "cnpj": "57136514000196",
-      "referenceDate": "2026-10-01",
-      "netAssets": 9086070.89,
+      "referenceDate": "2026-11-01",
+      "netAssets": 9194061.46,
       "units": 76723,
       "holders": 26,
-      "navReported": 118.42695,
-      "navCalculated": 118.42695,
+      "navReported": 119.834488,
+      "navCalculated": 119.834488,
       "navValidated": true
     },
     {
@@ -8379,6 +8379,13 @@
       "cnpj": "57306908000145",
       "referenceDate": "2026-07-01",
       "holders": 2
+    },
+    {
+      "cnpj": "57307513000167",
+      "referenceDate": "2026-11-01",
+      "netAssets": 614712.2,
+      "holders": 1,
+      "navReported": 899.322181
     },
     {
       "cnpj": "57350504000159",
@@ -9504,10 +9511,10 @@
     },
     {
       "cnpj": "61248346000106",
-      "referenceDate": "2026-10-01",
-      "netAssets": 2309546.44,
+      "referenceDate": "2026-11-01",
+      "netAssets": 2309184.49,
       "holders": 1,
-      "navReported": 1.204159
+      "navReported": 1.203971
     },
     {
       "cnpj": "61250889000150",
@@ -10042,10 +10049,10 @@
     },
     {
       "cnpj": "62385601000117",
-      "referenceDate": "2026-10-01",
-      "netAssets": 70806581.7,
+      "referenceDate": "2026-11-01",
+      "netAssets": 73076998.46,
       "holders": 1,
-      "navReported": 5317.815755
+      "navReported": 5488.331796
     },
     {
       "cnpj": "62429810000115",
@@ -10287,10 +10294,10 @@
     },
     {
       "cnpj": "62959750000142",
-      "referenceDate": "2026-10-01",
-      "netAssets": 122118842.25,
-      "holders": 927,
-      "navReported": 105.338692
+      "referenceDate": "2026-11-01",
+      "netAssets": 122038738.37,
+      "holders": 929,
+      "navReported": 105.269595
     },
     {
       "cnpj": "62962772000161",
@@ -11356,10 +11363,10 @@
     },
     {
       "cnpj": "65133202000157",
-      "referenceDate": "2026-10-01",
-      "netAssets": 66734493.95,
+      "referenceDate": "2026-11-01",
+      "netAssets": 66708036.15,
       "holders": 2,
-      "navReported": 974.477464
+      "navReported": 974.091119
     },
     {
       "cnpj": "65196656000177",
@@ -11552,9 +11559,9 @@
     {
       "cnpj": "65794655000124",
       "referenceDate": "2026-10-01",
-      "netAssets": 55161176.63,
+      "netAssets": 54466916.39,
       "holders": 4,
-      "navReported": 3129.037019
+      "navReported": 3089.654865
     },
     {
       "cnpj": "65837970000191",
@@ -12546,10 +12553,10 @@
     },
     {
       "cnpj": "68239830000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 27264593.94,
+      "referenceDate": "2026-11-01",
+      "netAssets": 30223374.47,
       "holders": 2,
-      "navReported": 108.225545
+      "navReported": 104.81132
     },
     {
       "cnpj": "68246163000192",

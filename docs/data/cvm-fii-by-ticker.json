@@ -14,7 +14,7 @@
     "conflictingTickers": 0,
     "ambiguousCnpjs": 35,
     "fiisWithCvmMetrics": 357,
-    "cvmFundsUnmatched": 1089
+    "cvmFundsUnmatched": 1090
   },
   "records": [
     {
@@ -541,11 +541,11 @@
       "ticker": "BTRU11",
       "cnpj": "08098114000128",
       "referenceDate": "2026-10-01",
-      "netAssets": 748869710.03,
+      "netAssets": 754818230.39,
       "units": 8898724,
       "holders": 816,
-      "navReported": 84.154729,
-      "navCalculated": 84.154729,
+      "navReported": 84.823198,
+      "navCalculated": 84.823198,
       "navValidated": true
     },
     {
@@ -697,11 +697,11 @@
       "ticker": "CNES11",
       "cnpj": "13551286000145",
       "referenceDate": "2026-10-01",
-      "netAssets": 215368832.38,
+      "netAssets": 218186499.35,
       "units": 34134825,
       "holders": 70870,
-      "navReported": 6.309358,
-      "navCalculated": 6.309358,
+      "navReported": 6.391903,
+      "navCalculated": 6.391903,
       "navValidated": true
     },
     {
@@ -1358,11 +1358,11 @@
       "ticker": "GSFI11",
       "cnpj": "11769604000113",
       "referenceDate": "2026-10-01",
-      "netAssets": 1655915406.99,
+      "netAssets": 1345375230.02,
       "units": 105215431,
       "holders": 6711,
-      "navReported": 15.738332,
-      "navCalculated": 15.738332,
+      "navReported": 12.786862,
+      "navCalculated": 12.786862,
       "navValidated": true
     },
     {
@@ -1528,9 +1528,9 @@
       "ticker": "HGIC11",
       "cnpj": "38456508000171",
       "referenceDate": "2026-10-01",
-      "netAssets": 51245748.91,
-      "holders": 727,
-      "navReported": 110.752059
+      "netAssets": 49844404.18,
+      "holders": 789,
+      "navReported": 107.72348
     },
     {
       "ticker": "HGLG11",
@@ -3758,11 +3758,11 @@
       "ticker": "ZAVI11",
       "cnpj": "40575940000123",
       "referenceDate": "2026-10-01",
-      "netAssets": 165039415.53,
+      "netAssets": 164525694.38,
       "units": 11733220,
-      "holders": 2505,
-      "navReported": 14.065995,
-      "navCalculated": 14.065995,
+      "holders": 2500,
+      "navReported": 14.022212,
+      "navCalculated": 14.022212,
       "navValidated": true
     },
     {
