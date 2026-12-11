@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAtUtc": "2026-12-10T01:12:22+00:00",
-  "githubRunId": "48446378250",
+  "checkedAtUtc": "2026-12-11T04:00:07+00:00",
+  "githubRunId": "48709906929",
   "source": "GitHub Actions - Radar CVM",
   "cvmMetricsStep": "success",
   "mappingStep": "success",
