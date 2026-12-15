@@ -14,7 +14,7 @@
     "conflictingTickers": 0,
     "ambiguousCnpjs": 35,
     "fiisWithCvmMetrics": 357,
-    "cvmFundsUnmatched": 1090
+    "cvmFundsUnmatched": 1098
   },
   "records": [
     {
@@ -42,23 +42,23 @@
     {
       "ticker": "AERO11",
       "cnpj": "57927297000152",
-      "referenceDate": "2026-10-01",
-      "netAssets": 60757440.7,
+      "referenceDate": "2026-11-01",
+      "netAssets": 60722624.76,
       "units": 627261,
       "holders": 44,
-      "navReported": 96.861499,
-      "navCalculated": 96.861499,
+      "navReported": 96.805994,
+      "navCalculated": 96.805994,
       "navValidated": true
     },
     {
       "ticker": "AFHI11",
       "cnpj": "36642293000158",
-      "referenceDate": "2026-10-01",
-      "netAssets": 503338676.64,
+      "referenceDate": "2026-11-01",
+      "netAssets": 510322302.06,
       "units": 5288811,
-      "holders": 41747,
-      "navReported": 95.170479,
-      "navCalculated": 95.170479,
+      "holders": 41711,
+      "navReported": 96.490932,
+      "navCalculated": 96.490932,
       "navValidated": true
     },
     {
@@ -86,23 +86,23 @@
     {
       "ticker": "ALMI11",
       "cnpj": "07122725000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 225457906.81,
+      "referenceDate": "2026-11-01",
+      "netAssets": 228408243.64,
       "units": 111177,
-      "holders": 1804,
-      "navReported": 2027.918606,
-      "navCalculated": 2027.918606,
+      "holders": 1795,
+      "navReported": 2054.4559,
+      "navCalculated": 2054.4559,
       "navValidated": true
     },
     {
       "ticker": "ALZR11",
       "cnpj": "28737771000185",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1764741253.13,
-      "units": 164260942,
-      "holders": 217309,
-      "navReported": 10.743523,
-      "navCalculated": 10.743523,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1730814141.48,
+      "units": 164209488,
+      "holders": 216410,
+      "navReported": 10.540281,
+      "navCalculated": 10.540281,
       "navValidated": true
     },
     {
@@ -138,12 +138,12 @@
     {
       "ticker": "APXR11",
       "cnpj": "52446271000179",
-      "referenceDate": "2026-10-01",
-      "netAssets": 8477615.46,
+      "referenceDate": "2026-11-01",
+      "netAssets": 8484062.36,
       "units": 109567,
-      "holders": 184,
-      "navReported": 77.373803,
-      "navCalculated": 77.373803,
+      "holders": 185,
+      "navReported": 77.432643,
+      "navCalculated": 77.432643,
       "navValidated": true
     },
     {
@@ -160,10 +160,10 @@
     {
       "ticker": "AQLL11",
       "cnpj": "13555918000149",
-      "referenceDate": "2026-10-01",
-      "netAssets": 111216082.51,
+      "referenceDate": "2026-11-01",
+      "netAssets": 111011116.51,
       "holders": 83,
-      "navReported": 762.704774
+      "navReported": 761.299145
     },
     {
       "ticker": "AROA11",
@@ -190,23 +190,23 @@
     {
       "ticker": "ARTE11",
       "cnpj": "53193237000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 97682790.71,
+      "referenceDate": "2026-11-01",
+      "netAssets": 100397755.32,
       "units": 9499643,
-      "holders": 1720,
-      "navReported": 10.282785,
-      "navCalculated": 10.282785,
+      "holders": 1819,
+      "navReported": 10.568582,
+      "navCalculated": 10.568582,
       "navValidated": true
     },
     {
       "ticker": "ASRF11",
       "cnpj": "45188033000145",
-      "referenceDate": "2026-10-01",
-      "netAssets": 37834971.48,
+      "referenceDate": "2026-11-01",
+      "netAssets": 38589553.12,
       "units": 4000,
       "holders": 103,
-      "navReported": 9458.74287,
-      "navCalculated": 9458.74287,
+      "navReported": 9647.38828,
+      "navCalculated": 9647.38828,
       "navValidated": true
     },
     {
@@ -264,56 +264,56 @@
     {
       "ticker": "BBFO11",
       "cnpj": "37180091000102",
-      "referenceDate": "2026-10-01",
-      "netAssets": 257999973.26,
+      "referenceDate": "2026-11-01",
+      "netAssets": 259824367.84,
       "units": 4003900,
-      "holders": 10980,
-      "navReported": 64.437167,
-      "navCalculated": 64.437167,
+      "holders": 10802,
+      "navReported": 64.892821,
+      "navCalculated": 64.892821,
       "navValidated": true
     },
     {
       "ticker": "BBIG11",
       "cnpj": "54375187000137",
-      "referenceDate": "2026-10-01",
-      "netAssets": 962567407.74,
+      "referenceDate": "2026-11-01",
+      "netAssets": 961388294.93,
       "units": 99120994,
-      "holders": 36353,
-      "navReported": 9.711035,
-      "navCalculated": 9.711035,
+      "holders": 35717,
+      "navReported": 9.699139,
+      "navCalculated": 9.699139,
       "navValidated": true
     },
     {
       "ticker": "BBPO11",
       "cnpj": "14410722000129",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1595025062.03,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1616400825.84,
       "units": 15919690,
-      "holders": 57122,
-      "navReported": 100.191967,
-      "navCalculated": 100.191967,
+      "holders": 56647,
+      "navReported": 101.534692,
+      "navCalculated": 101.534692,
       "navValidated": true
     },
     {
       "ticker": "BBRC11",
       "cnpj": "12681340000104",
-      "referenceDate": "2026-10-01",
-      "netAssets": 165059854.83,
+      "referenceDate": "2026-11-01",
+      "netAssets": 165021198.54,
       "units": 1590000,
-      "holders": 8311,
-      "navReported": 103.811229,
-      "navCalculated": 103.811229,
+      "holders": 8238,
+      "navReported": 103.786917,
+      "navCalculated": 103.786917,
       "navValidated": true
     },
     {
       "ticker": "BCIA11",
       "cnpj": "20216935000117",
-      "referenceDate": "2026-10-01",
-      "netAssets": 343555018.48,
+      "referenceDate": "2026-11-01",
+      "netAssets": 350081348.83,
       "units": 3719038,
-      "holders": 18828,
-      "navReported": 92.377389,
-      "navCalculated": 92.377389,
+      "holders": 18283,
+      "navReported": 94.132232,
+      "navCalculated": 94.132232,
       "navValidated": true
     },
     {
@@ -374,12 +374,12 @@
     {
       "ticker": "BLCA11",
       "cnpj": "41076748000155",
-      "referenceDate": "2026-10-01",
-      "netAssets": 191536030.22,
+      "referenceDate": "2026-11-01",
+      "netAssets": 191922587.79,
       "units": 1600000,
-      "holders": 498,
-      "navReported": 119.710019,
-      "navCalculated": 119.710019,
+      "holders": 493,
+      "navReported": 119.951617,
+      "navCalculated": 119.951617,
       "navValidated": true
     },
     {
@@ -416,12 +416,12 @@
     {
       "ticker": "BMLC11",
       "cnpj": "14376247000111",
-      "referenceDate": "2026-10-01",
-      "netAssets": 109192948.69,
+      "referenceDate": "2026-11-01",
+      "netAssets": 109830478.32,
       "units": 998405,
-      "holders": 1157,
-      "navReported": 109.36739,
-      "navCalculated": 109.36739,
+      "holders": 1142,
+      "navReported": 110.005938,
+      "navCalculated": 110.005938,
       "navValidated": true
     },
     {
@@ -496,23 +496,23 @@
     {
       "ticker": "BRLA11",
       "cnpj": "35652278000128",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1030452843.48,
-      "units": 5623115,
-      "holders": 592,
-      "navReported": 183.253027,
-      "navCalculated": 183.253027,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1035429903.3,
+      "units": 5647951,
+      "holders": 587,
+      "navReported": 183.328415,
+      "navCalculated": 183.328415,
       "navValidated": true
     },
     {
       "ticker": "BROF11",
       "cnpj": "48978859000104",
       "referenceDate": "2026-10-01",
-      "netAssets": 1260668061.03,
+      "netAssets": 1260731582.41,
       "units": 11610812,
       "holders": 9760,
-      "navReported": 108.57708,
-      "navCalculated": 108.57708,
+      "navReported": 108.582551,
+      "navCalculated": 108.582551,
       "navValidated": true
     },
     {
@@ -529,45 +529,45 @@
     {
       "ticker": "BTHI11",
       "cnpj": "64634907000195",
-      "referenceDate": "2026-10-01",
-      "netAssets": 389304345.37,
+      "referenceDate": "2026-11-01",
+      "netAssets": 393738817.96,
       "units": 3800000,
       "holders": 1,
-      "navReported": 102.448512,
-      "navCalculated": 102.448512,
+      "navReported": 103.615478,
+      "navCalculated": 103.615478,
       "navValidated": true
     },
     {
       "ticker": "BTRU11",
       "cnpj": "08098114000128",
-      "referenceDate": "2026-10-01",
-      "netAssets": 754818230.39,
+      "referenceDate": "2026-11-01",
+      "netAssets": 752924985.45,
       "units": 8898724,
-      "holders": 816,
-      "navReported": 84.823198,
-      "navCalculated": 84.823198,
+      "holders": 791,
+      "navReported": 84.610444,
+      "navCalculated": 84.610444,
       "navValidated": true
     },
     {
       "ticker": "BTSG11",
       "cnpj": "36098375000183",
-      "referenceDate": "2026-10-01",
-      "netAssets": 121029553.72,
+      "referenceDate": "2026-11-01",
+      "netAssets": 121035725.35,
       "units": 775015,
-      "holders": 106,
-      "navReported": 156.164144,
-      "navCalculated": 156.164144,
+      "holders": 108,
+      "navReported": 156.172107,
+      "navCalculated": 156.172107,
       "navValidated": true
     },
     {
       "ticker": "BTSI11",
       "cnpj": "36930464000144",
-      "referenceDate": "2026-10-01",
-      "netAssets": 855683314.96,
+      "referenceDate": "2026-11-01",
+      "netAssets": 857418419.13,
       "units": 6373961,
-      "holders": 228,
-      "navReported": 134.246713,
-      "navCalculated": 134.246713,
+      "holders": 229,
+      "navReported": 134.518931,
+      "navCalculated": 134.518931,
       "navValidated": true
     },
     {
@@ -611,10 +611,10 @@
     {
       "ticker": "CARE11",
       "cnpj": "13584584000131",
-      "referenceDate": "2026-10-01",
-      "netAssets": 247158437.69,
-      "holders": 6857,
-      "navReported": 34.321714
+      "referenceDate": "2026-11-01",
+      "netAssets": 248432884.01,
+      "holders": 6692,
+      "navReported": 34.517212
     },
     {
       "ticker": "CBOP11",
@@ -630,12 +630,12 @@
     {
       "ticker": "CCME11",
       "cnpj": "43010844000126",
-      "referenceDate": "2026-10-01",
-      "netAssets": 718842468.73,
+      "referenceDate": "2026-11-01",
+      "netAssets": 715755169.97,
       "units": 67797053,
-      "holders": 9314,
-      "navReported": 10.602857,
-      "navCalculated": 10.602857,
+      "holders": 9363,
+      "navReported": 10.55732,
+      "navCalculated": 10.55732,
       "navValidated": true
     },
     {
@@ -652,23 +652,23 @@
     {
       "ticker": "CENU11",
       "cnpj": "37899356000119",
-      "referenceDate": "2026-10-01",
-      "netAssets": 113995389.18,
+      "referenceDate": "2026-11-01",
+      "netAssets": 114950129.8,
       "units": 1139780,
       "holders": 27,
-      "navReported": 100.015257,
-      "navCalculated": 100.015257,
+      "navReported": 100.85291,
+      "navCalculated": 100.85291,
       "navValidated": true
     },
     {
       "ticker": "CEOC11",
       "cnpj": "15799397000109",
-      "referenceDate": "2026-10-01",
-      "netAssets": 124424509.68,
+      "referenceDate": "2026-11-01",
+      "netAssets": 125409908.32,
       "units": 1815696,
-      "holders": 3461,
-      "navReported": 68.527171,
-      "navCalculated": 68.527171,
+      "holders": 3418,
+      "navReported": 69.069882,
+      "navCalculated": 69.069882,
       "navValidated": true
     },
     {
@@ -696,12 +696,12 @@
     {
       "ticker": "CNES11",
       "cnpj": "13551286000145",
-      "referenceDate": "2026-10-01",
-      "netAssets": 218186499.35,
+      "referenceDate": "2026-11-01",
+      "netAssets": 217719012.86,
       "units": 34134825,
-      "holders": 70870,
-      "navReported": 6.391903,
-      "navCalculated": 6.391903,
+      "holders": 70152,
+      "navReported": 6.378208,
+      "navCalculated": 6.378208,
       "navValidated": true
     },
     {
@@ -718,23 +718,23 @@
     {
       "ticker": "CPOF11",
       "cnpj": "48916699000160",
-      "referenceDate": "2026-10-01",
-      "netAssets": 707025866.85,
-      "units": 5489284,
-      "holders": 120,
-      "navReported": 128.801109,
-      "navCalculated": 128.801109,
+      "referenceDate": "2026-11-01",
+      "netAssets": 759491107.98,
+      "units": 6017797,
+      "holders": 127,
+      "navReported": 126.207499,
+      "navCalculated": 126.207499,
       "navValidated": true
     },
     {
       "ticker": "CPTS11",
       "cnpj": "18979895000113",
-      "referenceDate": "2026-10-01",
-      "netAssets": 3062918242.47,
+      "referenceDate": "2026-11-01",
+      "netAssets": 3007367768.29,
       "units": 363503147,
-      "holders": 401045,
-      "navReported": 8.426112,
-      "navCalculated": 8.426112,
+      "holders": 399414,
+      "navReported": 8.273292,
+      "navCalculated": 8.273292,
       "navValidated": true
     },
     {
@@ -784,12 +784,12 @@
     {
       "ticker": "CXCE11",
       "cnpj": "10991914000115",
-      "referenceDate": "2026-10-01",
-      "netAssets": 108317812.43,
+      "referenceDate": "2026-11-01",
+      "netAssets": 108325178.39,
       "units": 1712950,
-      "holders": 2737,
-      "navReported": 63.234661,
-      "navCalculated": 63.234661,
+      "holders": 2736,
+      "navReported": 63.238961,
+      "navCalculated": 63.238961,
       "navValidated": true
     },
     {
@@ -850,23 +850,23 @@
     {
       "ticker": "CYLD11",
       "cnpj": "43010601000198",
-      "referenceDate": "2026-10-01",
-      "netAssets": 149914873.17,
+      "referenceDate": "2026-11-01",
+      "netAssets": 136963625.97,
       "units": 1241847,
       "holders": 133,
-      "navReported": 120.719278,
-      "navCalculated": 120.719278,
+      "navReported": 110.290258,
+      "navCalculated": 110.290258,
       "navValidated": true
     },
     {
       "ticker": "DAMA11",
       "cnpj": "53866872000101",
-      "referenceDate": "2026-10-01",
-      "netAssets": 37516479.6,
+      "referenceDate": "2026-11-01",
+      "netAssets": 36567660.11,
       "units": 5537031,
-      "holders": 984,
-      "navReported": 6.775559,
-      "navCalculated": 6.775559,
+      "holders": 986,
+      "navReported": 6.6042,
+      "navCalculated": 6.6042,
       "navValidated": true
     },
     {
@@ -943,12 +943,12 @@
     {
       "ticker": "EDGA11",
       "cnpj": "15333306000137",
-      "referenceDate": "2026-10-01",
-      "netAssets": 160570218.19,
+      "referenceDate": "2026-11-01",
+      "netAssets": 159992531.21,
       "units": 3812055,
-      "holders": 3430,
-      "navReported": 42.121695,
-      "navCalculated": 42.121695,
+      "holders": 3400,
+      "navReported": 41.970153,
+      "navCalculated": 41.970153,
       "navValidated": true
     },
     {
@@ -973,10 +973,10 @@
     {
       "ticker": "EGYR11",
       "cnpj": "36969658000153",
-      "referenceDate": "2026-10-01",
-      "netAssets": 100604629.69,
+      "referenceDate": "2026-11-01",
+      "netAssets": 100528181.15,
       "holders": 88,
-      "navReported": 131.965933
+      "navReported": 131.865653
     },
     {
       "ticker": "EIRA11",
@@ -1003,12 +1003,12 @@
     {
       "ticker": "EQIR11",
       "cnpj": "41076380000125",
-      "referenceDate": "2026-10-01",
-      "netAssets": 105832431.12,
+      "referenceDate": "2026-11-01",
+      "netAssets": 106799855.84,
       "units": 10909315,
-      "holders": 8946,
-      "navReported": 9.701107,
-      "navCalculated": 9.701107,
+      "holders": 8793,
+      "navReported": 9.789786,
+      "navCalculated": 9.789786,
       "navValidated": true
     },
     {
@@ -1036,23 +1036,23 @@
     {
       "ticker": "EXES11",
       "cnpj": "41076851000103",
-      "referenceDate": "2026-10-01",
-      "netAssets": 136230622.74,
-      "units": 14101454,
-      "holders": 3348,
-      "navReported": 9.66075,
-      "navCalculated": 9.66075,
+      "referenceDate": "2026-11-01",
+      "netAssets": 196571786.33,
+      "units": 20310994,
+      "holders": 3630,
+      "navReported": 9.678098,
+      "navCalculated": 9.678098,
       "navValidated": true
     },
     {
       "ticker": "FAED11",
       "cnpj": "11179118000145",
-      "referenceDate": "2026-10-01",
-      "netAssets": 153637574.08,
+      "referenceDate": "2026-11-01",
+      "netAssets": 154905347.97,
       "units": 692377,
-      "holders": 3761,
-      "navReported": 221.898726,
-      "navCalculated": 221.898726,
+      "holders": 3706,
+      "navReported": 223.729771,
+      "navCalculated": 223.729771,
       "navValidated": true
     },
     {
@@ -1080,23 +1080,23 @@
     {
       "ticker": "FCFL11",
       "cnpj": "11602654000101",
-      "referenceDate": "2026-10-01",
-      "netAssets": 431369642.72,
+      "referenceDate": "2026-11-01",
+      "netAssets": 434629418.84,
       "units": 3474010,
-      "holders": 2767,
-      "navReported": 124.170524,
-      "navCalculated": 124.170524,
+      "holders": 2741,
+      "navReported": 125.108857,
+      "navCalculated": 125.108857,
       "navValidated": true
     },
     {
       "ticker": "FEXC11",
       "cnpj": "09552812000114",
-      "referenceDate": "2026-10-01",
-      "netAssets": 986066863.57,
+      "referenceDate": "2026-11-01",
+      "netAssets": 995967889.54,
       "units": 99521172,
-      "holders": 216506,
-      "navReported": 9.908111,
-      "navCalculated": 9.908111,
+      "holders": 213979,
+      "navReported": 10.007598,
+      "navCalculated": 10.007598,
       "navValidated": true
     },
     {
@@ -1124,32 +1124,32 @@
     {
       "ticker": "FIIP11",
       "cnpj": "08696175000197",
-      "referenceDate": "2026-10-01",
-      "netAssets": 185899358.46,
+      "referenceDate": "2026-11-01",
+      "netAssets": 185774503.64,
       "units": 927162,
-      "holders": 5696,
-      "navReported": 200.503643,
-      "navCalculated": 200.503643,
+      "holders": 5637,
+      "navReported": 200.368979,
+      "navCalculated": 200.368979,
       "navValidated": true
     },
     {
       "ticker": "FISC11",
       "cnpj": "12804013000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 188908835.65,
+      "referenceDate": "2026-11-01",
+      "netAssets": 188990116.63,
       "units": 1699996,
-      "holders": 215,
-      "navReported": 111.123106,
-      "navCalculated": 111.123106,
+      "holders": 209,
+      "navReported": 111.170918,
+      "navCalculated": 111.170918,
       "navValidated": true
     },
     {
       "ticker": "FISD11",
       "cnpj": "16543270000189",
-      "referenceDate": "2026-10-01",
-      "netAssets": 15593138.96,
+      "referenceDate": "2026-11-01",
+      "netAssets": 15447865.79,
       "holders": 22,
-      "navReported": 14.53786
+      "navReported": 14.402418
     },
     {
       "ticker": "FIVN11",
@@ -1187,12 +1187,12 @@
     {
       "ticker": "FLMA11",
       "cnpj": "04141645000103",
-      "referenceDate": "2026-10-01",
-      "netAssets": 346650964.85,
+      "referenceDate": "2026-11-01",
+      "netAssets": 347058581.76,
       "units": 1380670,
-      "holders": 10431,
-      "navReported": 251.074453,
-      "navCalculated": 251.074453,
+      "holders": 10271,
+      "navReported": 251.369684,
+      "navCalculated": 251.369684,
       "navValidated": true
     },
     {
@@ -1220,12 +1220,12 @@
     {
       "ticker": "FPAB11",
       "cnpj": "03251720000118",
-      "referenceDate": "2026-10-01",
-      "netAssets": 265819335.26,
+      "referenceDate": "2026-11-01",
+      "netAssets": 268841354.89,
       "units": 750000,
-      "holders": 634,
-      "navReported": 354.42578,
-      "navCalculated": 354.42578,
+      "holders": 622,
+      "navReported": 358.45514,
+      "navCalculated": 358.45514,
       "navValidated": true
     },
     {
@@ -1291,12 +1291,12 @@
     {
       "ticker": "GCRI11",
       "cnpj": "38293897000161",
-      "referenceDate": "2026-10-01",
-      "netAssets": 134141977.28,
+      "referenceDate": "2026-11-01",
+      "netAssets": 134856382.07,
       "units": 1453859,
-      "holders": 3805,
-      "navReported": 92.266153,
-      "navCalculated": 92.266153,
+      "holders": 3743,
+      "navReported": 92.757538,
+      "navCalculated": 92.757538,
       "navValidated": true
     },
     {
@@ -1357,23 +1357,23 @@
     {
       "ticker": "GSFI11",
       "cnpj": "11769604000113",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1345375230.02,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1337375787.41,
       "units": 105215431,
-      "holders": 6711,
-      "navReported": 12.786862,
-      "navCalculated": 12.786862,
+      "holders": 6659,
+      "navReported": 12.710833,
+      "navCalculated": 12.710833,
       "navValidated": true
     },
     {
       "ticker": "GTWR11",
       "cnpj": "23740527000158",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1205413859.02,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1216820876.26,
       "units": 12000000,
-      "holders": 31593,
-      "navReported": 100.451155,
-      "navCalculated": 100.451155,
+      "holders": 31288,
+      "navReported": 101.40174,
+      "navCalculated": 101.40174,
       "navValidated": true
     },
     {
@@ -1401,12 +1401,12 @@
     {
       "ticker": "HBCR11",
       "cnpj": "36501159000137",
-      "referenceDate": "2026-10-01",
-      "netAssets": 197226224.27,
+      "referenceDate": "2026-11-01",
+      "netAssets": 196658392.18,
       "units": 1600000,
-      "holders": 79,
-      "navReported": 123.26639,
-      "navCalculated": 123.26639,
+      "holders": 86,
+      "navReported": 122.911495,
+      "navCalculated": 122.911495,
       "navValidated": true
     },
     {
@@ -1434,12 +1434,12 @@
     {
       "ticker": "HCRI11",
       "cnpj": "04066582000160",
-      "referenceDate": "2026-10-01",
-      "netAssets": 65210970.89,
+      "referenceDate": "2026-11-01",
+      "netAssets": 65740670.66,
       "units": 200000,
-      "holders": 2992,
-      "navReported": 326.054854,
-      "navCalculated": 326.054854,
+      "holders": 2957,
+      "navReported": 328.703353,
+      "navCalculated": 328.703353,
       "navValidated": true
     },
     {
@@ -1694,12 +1694,12 @@
     {
       "ticker": "HTMX11",
       "cnpj": "08706065000169",
-      "referenceDate": "2026-10-01",
-      "netAssets": 422506956.21,
+      "referenceDate": "2026-11-01",
+      "netAssets": 416132196.74,
       "units": 2888094,
-      "holders": 32628,
-      "navReported": 146.292661,
-      "navCalculated": 146.292661,
+      "holders": 32295,
+      "navReported": 144.085406,
+      "navCalculated": 144.085406,
       "navValidated": true
     },
     {
@@ -1716,12 +1716,12 @@
     {
       "ticker": "HUSC11",
       "cnpj": "28851767000143",
-      "referenceDate": "2026-10-01",
-      "netAssets": 127871766.39,
+      "referenceDate": "2026-11-01",
+      "netAssets": 126754479.88,
       "units": 850821,
-      "holders": 737,
-      "navReported": 150.292208,
-      "navCalculated": 150.292208,
+      "holders": 735,
+      "navReported": 150.336673,
+      "navCalculated": 148.979021,
       "navValidated": true
     },
     {
@@ -1746,12 +1746,12 @@
     {
       "ticker": "IBCR11",
       "cnpj": "40011251000196",
-      "referenceDate": "2026-10-01",
-      "netAssets": 84580542.05,
+      "referenceDate": "2026-11-01",
+      "netAssets": 84781513.9,
       "units": 958423,
-      "holders": 3462,
-      "navReported": 88.2497,
-      "navCalculated": 88.2497,
+      "holders": 3400,
+      "navReported": 88.45939,
+      "navCalculated": 88.45939,
       "navValidated": true
     },
     {
@@ -1779,23 +1779,23 @@
     {
       "ticker": "INDE11",
       "cnpj": "52635194000103",
-      "referenceDate": "2026-10-01",
-      "netAssets": 49769366.1,
+      "referenceDate": "2026-11-01",
+      "netAssets": 49830623.41,
       "units": 447921,
-      "holders": 181,
-      "navReported": 111.111928,
-      "navCalculated": 111.111928,
+      "holders": 185,
+      "navReported": 111.248688,
+      "navCalculated": 111.248688,
       "navValidated": true
     },
     {
       "ticker": "IRIM11",
       "cnpj": "41076564000195",
-      "referenceDate": "2026-10-01",
-      "netAssets": 2876535401.61,
+      "referenceDate": "2026-11-01",
+      "netAssets": 2906385198.13,
       "units": 35225947,
-      "holders": 191987,
-      "navReported": 81.659562,
-      "navCalculated": 81.659562,
+      "holders": 190446,
+      "navReported": 82.506943,
+      "navCalculated": 82.506943,
       "navValidated": true
     },
     {
@@ -2026,12 +2026,12 @@
     {
       "ticker": "KONG11",
       "cnpj": "66743243000128",
-      "referenceDate": "2026-10-01",
-      "netAssets": 65630913.22,
+      "referenceDate": "2026-11-01",
+      "netAssets": 65570111.53,
       "units": 688230,
       "holders": 177,
-      "navReported": 95.36189,
-      "navCalculated": 95.36189,
+      "navReported": 95.273544,
+      "navCalculated": 95.273544,
       "navValidated": true
     },
     {
@@ -2081,12 +2081,12 @@
     {
       "ticker": "LKDV11",
       "cnpj": "40102445000105",
-      "referenceDate": "2026-10-01",
-      "netAssets": 74465000.42,
+      "referenceDate": "2026-11-01",
+      "netAssets": 74555251.84,
       "units": 66811,
       "holders": 100,
-      "navReported": 1114.56198,
-      "navCalculated": 1114.56198,
+      "navReported": 1115.912826,
+      "navCalculated": 1115.912826,
       "navValidated": true
     },
     {
@@ -2114,12 +2114,12 @@
     {
       "ticker": "LRDI11",
       "cnpj": "41088534000107",
-      "referenceDate": "2026-10-01",
-      "netAssets": 30563203.81,
+      "referenceDate": "2026-11-01",
+      "netAssets": 29656702.18,
       "units": 370244,
       "holders": 165,
-      "navReported": 82.548816,
-      "navCalculated": 82.548816,
+      "navReported": 80.100426,
+      "navCalculated": 80.100426,
       "navValidated": true
     },
     {
@@ -2163,12 +2163,12 @@
     {
       "ticker": "LVBI11",
       "cnpj": "30629603000118",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1935551694.43,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1968109213.98,
       "units": 16118565,
-      "holders": 125159,
-      "navReported": 120.082135,
-      "navCalculated": 120.082135,
+      "holders": 123845,
+      "navReported": 122.102012,
+      "navCalculated": 122.102012,
       "navValidated": true
     },
     {
@@ -2196,23 +2196,23 @@
     {
       "ticker": "MAXR11",
       "cnpj": "11274415000170",
-      "referenceDate": "2026-10-01",
-      "netAssets": 101375145.27,
+      "referenceDate": "2026-11-01",
+      "netAssets": 104771653.56,
       "units": 1125655,
-      "holders": 3296,
-      "navReported": 90.058806,
-      "navCalculated": 90.058806,
+      "holders": 3262,
+      "navReported": 93.076168,
+      "navCalculated": 93.076168,
       "navValidated": true
     },
     {
       "ticker": "MCCI11",
       "cnpj": "23648935000184",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1579503873.2,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1607031149.03,
       "units": 16960024,
-      "holders": 124047,
-      "navReported": 93.130993,
-      "navCalculated": 93.130993,
+      "holders": 123561,
+      "navReported": 94.754061,
+      "navCalculated": 94.754061,
       "navValidated": true
     },
     {
@@ -2229,12 +2229,12 @@
     {
       "ticker": "MCHY11",
       "cnpj": "36655973000106",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1086680131.89,
-      "units": 111598921,
-      "holders": 91659,
-      "navReported": 9.737371,
-      "navCalculated": 9.737371,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1149516578.0,
+      "units": 118993205,
+      "holders": 89698,
+      "navReported": 9.660355,
+      "navCalculated": 9.660355,
       "navValidated": true
     },
     {
@@ -2251,12 +2251,12 @@
     {
       "ticker": "MGHT11",
       "cnpj": "34197776000165",
-      "referenceDate": "2026-10-01",
-      "netAssets": 25273288.36,
+      "referenceDate": "2026-11-01",
+      "netAssets": 25579203.38,
       "units": 1313784,
-      "holders": 2927,
-      "navReported": 19.237019,
-      "navCalculated": 19.237019,
+      "holders": 2909,
+      "navReported": 19.46987,
+      "navCalculated": 19.46987,
       "navValidated": true
     },
     {
@@ -2273,12 +2273,12 @@
     {
       "ticker": "MMPD11",
       "cnpj": "41080968000152",
-      "referenceDate": "2026-10-01",
-      "netAssets": 35796314.58,
+      "referenceDate": "2026-11-01",
+      "netAssets": 36202847.35,
       "units": 530497,
       "holders": 104,
-      "navReported": 67.476941,
-      "navCalculated": 67.476941,
+      "navReported": 68.243265,
+      "navCalculated": 68.243265,
       "navValidated": true
     },
     {
@@ -2317,12 +2317,12 @@
     {
       "ticker": "NCHB11",
       "cnpj": "18085673000157",
-      "referenceDate": "2026-10-01",
-      "netAssets": 153385848.47,
+      "referenceDate": "2026-11-01",
+      "netAssets": 155137436.51,
       "units": 15281388,
-      "holders": 9745,
-      "navReported": 10.037429,
-      "navCalculated": 10.037429,
+      "holders": 9662,
+      "navReported": 10.152051,
+      "navCalculated": 10.152051,
       "navValidated": true
     },
     {
@@ -2350,12 +2350,12 @@
     {
       "ticker": "NSLU11",
       "cnpj": "08014513000163",
-      "referenceDate": "2026-10-01",
-      "netAssets": 323096431.08,
+      "referenceDate": "2026-11-01",
+      "netAssets": 325210866.72,
       "units": 1293286,
-      "holders": 5200,
-      "navReported": 249.825971,
-      "navCalculated": 249.825971,
+      "holders": 5183,
+      "navReported": 251.460904,
+      "navCalculated": 251.460904,
       "navValidated": true
     },
     {
@@ -2610,23 +2610,23 @@
     {
       "ticker": "PVBI11",
       "cnpj": "35652102000176",
-      "referenceDate": "2026-10-01",
-      "netAssets": 2844307834.3,
+      "referenceDate": "2026-11-01",
+      "netAssets": 2847108524.64,
       "units": 27130067,
-      "holders": 177678,
-      "navReported": 104.839691,
-      "navCalculated": 104.839691,
+      "holders": 173892,
+      "navReported": 104.942923,
+      "navCalculated": 104.942923,
       "navValidated": true
     },
     {
       "ticker": "QAGR11",
       "cnpj": "32754734000152",
-      "referenceDate": "2026-10-01",
-      "netAssets": 362002046.42,
+      "referenceDate": "2026-11-01",
+      "netAssets": 362725579.1,
       "units": 5452634,
-      "holders": 12963,
-      "navReported": 66.390307,
-      "navCalculated": 66.390307,
+      "holders": 12786,
+      "navReported": 66.523001,
+      "navCalculated": 66.523001,
       "navValidated": true
     },
     {
@@ -2686,23 +2686,23 @@
     {
       "ticker": "RBRI11",
       "cnpj": "32441656000136",
-      "referenceDate": "2026-10-01",
-      "netAssets": 38928198.19,
+      "referenceDate": "2026-11-01",
+      "netAssets": 38781131.39,
       "units": 139665,
       "holders": 138,
-      "navReported": 278.725509,
-      "navCalculated": 278.725509,
+      "navReported": 277.672512,
+      "navCalculated": 277.672512,
       "navValidated": true
     },
     {
       "ticker": "RBRK11",
       "cnpj": "53391653000105",
-      "referenceDate": "2026-10-01",
-      "netAssets": 211334293.36,
+      "referenceDate": "2026-11-01",
+      "netAssets": 212750369.54,
       "units": 1832784,
       "holders": 19,
-      "navReported": 115.307801,
-      "navCalculated": 115.307801,
+      "navReported": 116.080438,
+      "navCalculated": 116.080438,
       "navValidated": true
     },
     {
@@ -2727,12 +2727,12 @@
     {
       "ticker": "RBRR11",
       "cnpj": "29467977000103",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1515816614.16,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1148249753.64,
       "units": 16300275,
-      "holders": 134857,
-      "navReported": 92.993315,
-      "navCalculated": 92.993315,
+      "holders": 133527,
+      "navReported": 70.443582,
+      "navCalculated": 70.443582,
       "navValidated": true
     },
     {
@@ -2749,12 +2749,12 @@
     {
       "ticker": "RBRX11",
       "cnpj": "41088458000121",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1341608212.52,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1337773780.64,
       "units": 146354302,
-      "holders": 126012,
-      "navReported": 9.166852,
-      "navCalculated": 9.166852,
+      "holders": 124022,
+      "navReported": 9.140652,
+      "navCalculated": 9.140652,
       "navValidated": true
     },
     {
@@ -2771,42 +2771,42 @@
     {
       "ticker": "RCFA11",
       "cnpj": "27771586000144",
-      "referenceDate": "2026-10-01",
-      "netAssets": 10409587.57,
+      "referenceDate": "2026-11-01",
+      "netAssets": 10364362.76,
       "holders": 279,
-      "navReported": 17.826893
+      "navReported": 17.749443
     },
     {
       "ticker": "RCFF11",
       "cnpj": "35689670000141",
-      "referenceDate": "2026-10-01",
-      "netAssets": 33361477.15,
+      "referenceDate": "2026-11-01",
+      "netAssets": 33301744.91,
       "units": 323200,
       "holders": 112,
-      "navReported": 103.222392,
-      "navCalculated": 103.222392,
+      "navReported": 103.037577,
+      "navCalculated": 103.037577,
       "navValidated": true
     },
     {
       "ticker": "RCRI11",
       "cnpj": "60801196000145",
-      "referenceDate": "2026-10-01",
-      "netAssets": 40085188.62,
+      "referenceDate": "2026-11-01",
+      "netAssets": 40198519.68,
       "units": 422144,
-      "holders": 390,
-      "navReported": 94.956197,
-      "navCalculated": 94.956197,
+      "holders": 391,
+      "navReported": 95.224662,
+      "navCalculated": 95.224662,
       "navValidated": true
     },
     {
       "ticker": "RDLI11",
       "cnpj": "53391567000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 717978.95,
+      "referenceDate": "2026-11-01",
+      "netAssets": 719721.02,
       "units": 1924193,
       "holders": 297,
-      "navReported": 0.373133,
-      "navCalculated": 0.373133,
+      "navReported": 0.374038,
+      "navCalculated": 0.374038,
       "navValidated": true
     },
     {
@@ -2974,12 +2974,12 @@
     {
       "ticker": "RZAK11",
       "cnpj": "36642219000131",
-      "referenceDate": "2026-10-01",
-      "netAssets": 774457320.94,
+      "referenceDate": "2026-11-01",
+      "netAssets": 777290190.32,
       "units": 8807885,
-      "holders": 41361,
-      "navReported": 87.927729,
-      "navCalculated": 87.927729,
+      "holders": 40655,
+      "navReported": 88.249357,
+      "navCalculated": 88.249357,
       "navValidated": true
     },
     {
@@ -2996,12 +2996,12 @@
     {
       "ticker": "RZZI11",
       "cnpj": "54134474000155",
-      "referenceDate": "2026-10-01",
-      "netAssets": 146084726.97,
+      "referenceDate": "2026-11-01",
+      "netAssets": 146105510.92,
       "units": 111541,
       "holders": 115,
-      "navReported": 1309.695331,
-      "navCalculated": 1309.695331,
+      "navReported": 1309.881666,
+      "navCalculated": 1309.881666,
       "navValidated": true
     },
     {
@@ -3078,12 +3078,12 @@
     {
       "ticker": "SNCI11",
       "cnpj": "41076710000182",
-      "referenceDate": "2026-10-01",
-      "netAssets": 404000902.05,
+      "referenceDate": "2026-11-01",
+      "netAssets": 404645278.23,
       "units": 4200000,
-      "holders": 33720,
-      "navReported": 96.190691,
-      "navCalculated": 96.190691,
+      "holders": 33422,
+      "navReported": 96.344114,
+      "navCalculated": 96.344114,
       "navValidated": true
     },
     {
@@ -3100,23 +3100,21 @@
     {
       "ticker": "SNFF11",
       "cnpj": "40011225000168",
-      "referenceDate": "2026-10-01",
-      "netAssets": 307177358.86,
-      "units": 4020635,
-      "holders": 24667,
-      "navReported": 76.40021,
-      "navCalculated": 76.40021,
-      "navValidated": true
+      "referenceDate": "2026-11-01",
+      "netAssets": 0.0,
+      "units": 0,
+      "holders": 0,
+      "navReported": 0.0
     },
     {
       "ticker": "SNME11",
       "cnpj": "52227760000130",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1499946103.12,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1516691096.58,
       "units": 158034714,
-      "holders": 10130,
-      "navReported": 9.491244,
-      "navCalculated": 9.491244,
+      "holders": 125392,
+      "navReported": 9.597202,
+      "navCalculated": 9.597202,
       "navValidated": true
     },
     {
@@ -3146,12 +3144,12 @@
     {
       "ticker": "SPMO11",
       "cnpj": "40225262000179",
-      "referenceDate": "2026-10-01",
-      "netAssets": 306249357.36,
-      "units": 1816065,
+      "referenceDate": "2026-11-01",
+      "netAssets": 306246932.97,
+      "units": 1816253,
       "holders": 15,
-      "navReported": 168.633478,
-      "navCalculated": 168.633478,
+      "navReported": 168.614688,
+      "navCalculated": 168.614688,
       "navValidated": true
     },
     {
@@ -3165,12 +3163,12 @@
     {
       "ticker": "SPXS11",
       "cnpj": "43010543000100",
-      "referenceDate": "2026-10-01",
-      "netAssets": 184508678.56,
+      "referenceDate": "2026-11-01",
+      "netAssets": 185015557.48,
       "units": 20189040,
-      "holders": 19037,
-      "navReported": 9.139052,
-      "navCalculated": 9.139052,
+      "holders": 18711,
+      "navReported": 9.164158,
+      "navCalculated": 9.164158,
       "navValidated": true
     },
     {
@@ -3184,12 +3182,12 @@
     {
       "ticker": "STRX11",
       "cnpj": "11044355000107",
-      "referenceDate": "2026-10-01",
-      "netAssets": 248082867.76,
+      "referenceDate": "2026-11-01",
+      "netAssets": 247970156.32,
       "units": 1613559,
       "holders": 111,
-      "navReported": 153.748867,
-      "navCalculated": 153.748867,
+      "navReported": 153.679014,
+      "navCalculated": 153.679014,
       "navValidated": true
     },
     {
@@ -3211,12 +3209,12 @@
     {
       "ticker": "TELM11",
       "cnpj": "45188099000135",
-      "referenceDate": "2026-10-01",
-      "netAssets": 31738489.29,
+      "referenceDate": "2026-11-01",
+      "netAssets": 32786481.87,
       "units": 3100500,
-      "holders": 514,
-      "navReported": 10.236571,
-      "navCalculated": 10.236571,
+      "holders": 512,
+      "navReported": 10.574579,
+      "navCalculated": 10.574579,
       "navValidated": true
     },
     {
@@ -3230,12 +3228,12 @@
     {
       "ticker": "TJKB11",
       "cnpj": "39714024000148",
-      "referenceDate": "2026-10-01",
-      "netAssets": 599914794.91,
+      "referenceDate": "2026-11-01",
+      "netAssets": 599049676.72,
       "units": 2146524,
-      "holders": 846,
-      "navReported": 279.481988,
-      "navCalculated": 279.481988,
+      "holders": 853,
+      "navReported": 279.078956,
+      "navCalculated": 279.078956,
       "navValidated": true
     },
     {
@@ -3282,12 +3280,12 @@
     {
       "ticker": "TRNT11",
       "cnpj": "04722883000102",
-      "referenceDate": "2026-10-01",
-      "netAssets": 669049966.59,
+      "referenceDate": "2026-11-01",
+      "netAssets": 765228422.29,
       "units": 3935562,
-      "holders": 492,
-      "navReported": 170.001125,
-      "navCalculated": 170.001125,
+      "holders": 491,
+      "navReported": 194.439428,
+      "navCalculated": 194.439428,
       "navValidated": true
     },
     {
@@ -3334,12 +3332,12 @@
     {
       "ticker": "TSNC11",
       "cnpj": "17007443000107",
-      "referenceDate": "2026-10-01",
-      "netAssets": 73206927.34,
+      "referenceDate": "2026-11-01",
+      "netAssets": 73263230.64,
       "units": 1086780,
       "holders": 109,
-      "navReported": 67.361313,
-      "navCalculated": 67.361313,
+      "navReported": 67.41312,
+      "navCalculated": 67.41312,
       "navValidated": true
     },
     {
@@ -3430,23 +3428,23 @@
     {
       "ticker": "VGIP11",
       "cnpj": "34197811000146",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1068908931.89,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1090722709.53,
       "units": 11787247,
-      "holders": 80163,
-      "navReported": 90.68351,
-      "navCalculated": 90.68351,
+      "holders": 79078,
+      "navReported": 92.534135,
+      "navCalculated": 92.534135,
       "navValidated": true
     },
     {
       "ticker": "VGIR11",
       "cnpj": "29852732000191",
-      "referenceDate": "2026-10-01",
-      "netAssets": 1386107420.4,
+      "referenceDate": "2026-11-01",
+      "netAssets": 1424753448.94,
       "units": 146101287,
-      "holders": 297984,
-      "navReported": 9.487305,
-      "navCalculated": 9.487305,
+      "holders": 300676,
+      "navReported": 9.75182,
+      "navCalculated": 9.75182,
       "navValidated": true
     },
     {
@@ -3512,12 +3510,12 @@
     {
       "ticker": "VOTS11",
       "cnpj": "17870926000130",
-      "referenceDate": "2026-10-01",
-      "netAssets": 72862611.82,
+      "referenceDate": "2026-11-01",
+      "netAssets": 72736802.74,
       "units": 827913,
-      "holders": 559,
-      "navReported": 88.007571,
-      "navCalculated": 88.007571,
+      "holders": 564,
+      "navReported": 87.855611,
+      "navCalculated": 87.855611,
       "navValidated": true
     },
     {
@@ -3556,12 +3554,12 @@
     {
       "ticker": "VSHO11",
       "cnpj": "23740595000117",
-      "referenceDate": "2026-10-01",
-      "netAssets": 252928392.5,
+      "referenceDate": "2026-11-01",
+      "netAssets": 252675325.8,
       "units": 2098800,
-      "holders": 2758,
-      "navReported": 120.510955,
-      "navCalculated": 120.510955,
+      "holders": 2742,
+      "navReported": 120.390378,
+      "navCalculated": 120.390378,
       "navValidated": true
     },
     {
@@ -3578,12 +3576,12 @@
     {
       "ticker": "VTPL11",
       "cnpj": "15098422000119",
-      "referenceDate": "2026-10-01",
-      "netAssets": 166999779.18,
+      "referenceDate": "2026-11-01",
+      "netAssets": 167252829.81,
       "units": 1386242,
       "holders": 125,
-      "navReported": 120.469427,
-      "navCalculated": 120.469427,
+      "navReported": 120.651971,
+      "navCalculated": 120.651971,
       "navValidated": true
     },
     {
@@ -3600,12 +3598,12 @@
     {
       "ticker": "VVRI11",
       "cnpj": "49184940000177",
-      "referenceDate": "2026-10-01",
-      "netAssets": 285094596.62,
-      "units": 33118824,
-      "holders": 385,
-      "navReported": 8.608234,
-      "navCalculated": 8.608234,
+      "referenceDate": "2026-11-01",
+      "netAssets": 255941774.03,
+      "units": 33118827,
+      "holders": 454,
+      "navReported": 7.727984,
+      "navCalculated": 7.727984,
       "navValidated": true
     },
     {
@@ -3659,10 +3657,10 @@
     {
       "ticker": "XPCM11",
       "cnpj": "16802320000103",
-      "referenceDate": "2026-10-01",
-      "netAssets": 58497236.94,
-      "holders": 14736,
-      "navReported": 15.901204
+      "referenceDate": "2026-11-01",
+      "netAssets": 58712097.9,
+      "holders": 14588,
+      "navReported": 15.959609
     },
     {
       "ticker": "XPIN11",
@@ -3708,12 +3706,12 @@
     {
       "ticker": "XTED11",
       "cnpj": "15006267000163",
-      "referenceDate": "2026-10-01",
-      "netAssets": 133678256.3,
+      "referenceDate": "2026-11-01",
+      "netAssets": 119857479.71,
       "units": 9900000,
-      "holders": 2679,
-      "navReported": 13.502854,
-      "navCalculated": 13.502854,
+      "holders": 2628,
+      "navReported": 12.106816,
+      "navCalculated": 12.106816,
       "navValidated": true
     },
     {
