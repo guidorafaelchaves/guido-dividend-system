@@ -57,7 +57,7 @@
     {
       "id": "cia_aberta-cad",
       "title": "Cias Abertas: Informação Cadastral",
-      "metadataUpdated": "2026-12-14T11:01:15.959813",
+      "metadataUpdated": "2026-12-15T11:01:04.607038",
       "license": "odc-odbl",
       "datasetUrl": "https://dados.cvm.gov.br/dataset/cia_aberta-cad",
       "resources": [
@@ -65,7 +65,7 @@
           "name": "Cias Abertas",
           "format": "CSV",
           "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
-          "lastModified": "2026-12-14T08:01:15.868299"
+          "lastModified": "2026-12-15T08:01:04.136376"
         },
         {
           "name": "Dicionário de Dados",
