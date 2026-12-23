@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataType": "b3-eod-feed-status",
-  "checkedAtUtc": "2026-12-22T17:47:06.339Z",
-  "githubRunId": "51127261484",
+  "checkedAtUtc": "2026-12-23T17:40:25.459Z",
+  "githubRunId": "51397030467",
   "feedConfiguredAndRightsConfirmed": false,
   "feedStepOutcome": "skipped",
   "latestPublishedSnapshot": null,
